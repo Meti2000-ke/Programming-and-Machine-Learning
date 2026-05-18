@@ -54,8 +54,8 @@ This repository contains coursework completed as part of the Programming and Mac
 ## 🚀 How to Use
 
 1. Clone this repository:
-```bash
 git clone https://github.com/Meti2000-ke/programming-and-machine-learning.git
+
 ## Install required dependencies
 pip install numpy pandas matplotlib seaborn scikit-learn
 ## Run Jupyter notebooks
